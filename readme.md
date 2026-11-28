@@ -34,25 +34,6 @@ The following projects are part of my engineering roadmap:
 
 ---
 
-### Professional experience
-
-**Quality Assurance Engineer (Junior)**
-
-Working with software quality across web applications and backend integrations.
-
-- Design and execute functional, regression, integration, and end-to-end tests.
-- Develop automated web tests using Cypress and JavaScript.
-- Automate API validations and workflows involving multiple endpoints.
-- Investigate defects, analyze application behavior, and validate business rules.
-- Work with test cases, bug reports, and quality documentation.
-- Collaborate with developers and cross-functional teams to improve software reliability.
-
-**Automation impact:**
-- Reduced a manual web testing flow from approximately 5 minutes to 30 seconds through Cypress automation.
-- Automated validation of 30+ API endpoints, reducing an execution flow from approximately 3 minutes to 15 seconds.
-
----
-
 ### Tech stack
 
 **Languages**
